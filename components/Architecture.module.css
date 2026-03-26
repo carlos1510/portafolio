@@ -1,0 +1,78 @@
+.arch {
+  border-bottom: 1px solid var(--border);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.patternCard {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.patternTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.patternIcon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  border: 1px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.patternAbbr {
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-family: var(--font-jetbrains, monospace);
+  letter-spacing: 0.1em;
+  border: 1px solid;
+  padding: 0.25rem 0.6rem;
+  border-radius: 100px;
+}
+
+.patternName {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.patternDesc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.pillars {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.pillar {
+  font-size: 0.72rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 100px;
+  border: 1px solid;
+  font-family: var(--font-jetbrains, monospace);
+}
