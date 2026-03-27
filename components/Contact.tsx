@@ -53,7 +53,7 @@ export default function Contact() {
 
               <div className={styles.contactItems}>
                 <a
-                  href="mailto:contacto@carlosdev.pro"
+                  href="mailto:carloscle1510@gmail.com"
                   className={styles.contactItem}
                 >
                   <span className={styles.contactIcon}>
@@ -61,12 +61,12 @@ export default function Contact() {
                   </span>
                   <div>
                     <div className={styles.contactLabel}>Email</div>
-                    <div className={styles.contactValue}>contacto@carlosdev.pro</div>
+                    <div className={styles.contactValue}>carloscle1510@gmail.com</div>
                   </div>
                 </a>
 
                 <a
-                  href="https://github.com/carlos-dev"
+                  href="https://github.com/carlos1510"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactItem}
@@ -76,12 +76,12 @@ export default function Contact() {
                   </span>
                   <div>
                     <div className={styles.contactLabel}>GitHub</div>
-                    <div className={styles.contactValue}>github.com/carlos-dev</div>
+                    <div className={styles.contactValue}>github.com/carlos1510</div>
                   </div>
                 </a>
 
                 <a
-                  href="https://linkedin.com/in/carlos-dev"
+                  href="https://www.linkedin.com/in/carlosvasquezc/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactItem}
@@ -91,7 +91,7 @@ export default function Contact() {
                   </span>
                   <div>
                     <div className={styles.contactLabel}>LinkedIn</div>
-                    <div className={styles.contactValue}>linkedin.com/in/carlos-dev</div>
+                    <div className={styles.contactValue}>linkedin.com/in/carlosvasquezc</div>
                   </div>
                 </a>
 
@@ -101,7 +101,7 @@ export default function Contact() {
                   </span>
                   <div>
                     <div className={styles.contactLabel}>Ubicación</div>
-                    <div className={styles.contactValue}>Colombia 🇨🇴 (Remoto)</div>
+                    <div className={styles.contactValue}>Perú 🇵🇪 (Remoto)</div>
                   </div>
                 </div>
               </div>

@@ -11,9 +11,9 @@ const quickLinks = [
 ];
 
 const socials = [
-  { href: "https://github.com/carlos-dev", icon: <Github size={18} />, label: "GitHub" },
-  { href: "https://linkedin.com/in/carlos-dev", icon: <Linkedin size={18} />, label: "LinkedIn" },
-  { href: "mailto:contacto@carlosdev.pro", icon: <Mail size={18} />, label: "Email" },
+  { href: "https://github.com/carlos1510", icon: <Github size={18} />, label: "GitHub" },
+  { href: "https://www.linkedin.com/in/carlosvasquezc/", icon: <Linkedin size={18} />, label: "LinkedIn" },
+  { href: "mailto:carloscle1510@gmail.com", icon: <Mail size={18} />, label: "Email" },
 ];
 
 export default function Footer() {
@@ -88,7 +88,7 @@ export default function Footer() {
             © {year} carlos.dev — Todos los derechos reservados
           </span>
           <span className={styles.made}>
-            Hecho con <Heart size={13} fill="currentColor" /> en Colombia
+            Hecho con <Heart size={13} fill="currentColor" /> en Perú
           </span>
         </div>
       </div>
