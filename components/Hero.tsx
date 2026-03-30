@@ -150,7 +150,7 @@ export default function Hero() {
             className={styles.socials}
           >
             <a
-              href="https://github.com/carloscle1510"
+              href="https://github.com/carlos1510"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
@@ -159,7 +159,7 @@ export default function Hero() {
               <Github size={20} />
             </a>
             <a
-              href="https://linkedin.com/in/carloscle1510"
+              href="https://www.linkedin.com/in/carlosvasquezc/"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
@@ -192,10 +192,10 @@ export default function Hero() {
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.3 }}
                   className={`${styles.terminalLine} ${line.type === "cmd"
-                      ? styles.termCmd
-                      : line.type === "success"
-                        ? styles.termSuccess
-                        : styles.termOut
+                    ? styles.termCmd
+                    : line.type === "success"
+                      ? styles.termSuccess
+                      : styles.termOut
                     }`}
                 >
                   {line.text}

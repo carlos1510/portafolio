@@ -7,14 +7,31 @@ import styles from "./Contact.module.css";
 
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    console.log("Form submitted:", form);
-    setSent(true);
-    setTimeout(() => setSent(false), 4000);
-    setForm({ name: "", email: "", message: "" });
+    if (status === "sending") return;
+
+    setStatus("sending");
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      if (!res.ok) throw new Error("Error al enviar el mensaje");
+
+      setStatus("success");
+      setForm({ name: "", email: "", message: "" });
+      setTimeout(() => setStatus("idle"), 5000);
+    } catch (err) {
+      console.error(err);
+      setStatus("error");
+      setTimeout(() => setStatus("idle"), 5000);
+    }
   };
 
   return (
@@ -66,7 +83,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href="https://github.com/carloscle1510"
+                  href="https://github.com/carlos1510"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactItem}
@@ -81,7 +98,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href="https://www.linkedin.com/in/carloscle1510"
+                  href="https://www.linkedin.com/in/carlosvasquezc/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactItem}
@@ -178,9 +195,17 @@ export default function Contact() {
                 />
               </div>
 
-              <button type="submit" className={`btn-primary ${styles.submitBtn}`}>
-                {sent ? (
+              <button
+                type="submit"
+                className={`btn-primary ${styles.submitBtn}`}
+                disabled={status === "sending"}
+              >
+                {status === "sending" ? (
+                  "Enviando..."
+                ) : status === "success" ? (
                   "¡Mensaje enviado! ✓"
+                ) : status === "error" ? (
+                  "Error al enviar ✗"
                 ) : (
                   <>
                     Enviar mensaje <Send size={16} />
