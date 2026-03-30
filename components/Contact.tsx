@@ -66,7 +66,7 @@ export default function Contact() {
                 </a>
 
                 <a
-                  href="https://github.com/carlos1510"
+                  href="https://github.com/carloscle1510"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactItem}
@@ -76,12 +76,12 @@ export default function Contact() {
                   </span>
                   <div>
                     <div className={styles.contactLabel}>GitHub</div>
-                    <div className={styles.contactValue}>github.com/carlos1510</div>
+                    <div className={styles.contactValue}>github.com/carloscle1510</div>
                   </div>
                 </a>
 
                 <a
-                  href="https://www.linkedin.com/in/carlosvasquezc/"
+                  href="https://www.linkedin.com/in/carloscle1510"
                   target="_blank"
                   rel="noopener noreferrer"
                   className={styles.contactItem}
@@ -91,7 +91,7 @@ export default function Contact() {
                   </span>
                   <div>
                     <div className={styles.contactLabel}>LinkedIn</div>
-                    <div className={styles.contactValue}>linkedin.com/in/carlosvasquezc</div>
+                    <div className={styles.contactValue}>linkedin.com/in/carloscle1510</div>
                   </div>
                 </a>
 

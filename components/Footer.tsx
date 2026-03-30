@@ -11,8 +11,8 @@ const quickLinks = [
 ];
 
 const socials = [
-  { href: "https://github.com/carlos1510", icon: <Github size={18} />, label: "GitHub" },
-  { href: "https://www.linkedin.com/in/carlosvasquezc/", icon: <Linkedin size={18} />, label: "LinkedIn" },
+  { href: "https://github.com/carloscle1510", icon: <Github size={18} />, label: "GitHub" },
+  { href: "https://www.linkedin.com/in/carloscle1510", icon: <Linkedin size={18} />, label: "LinkedIn" },
   { href: "mailto:carloscle1510@gmail.com", icon: <Mail size={18} />, label: "Email" },
 ];
 
@@ -32,12 +32,12 @@ export default function Footer() {
             <div className={styles.logo}>
               <Terminal size={18} />
               <span>
-                carlos<span className={styles.accent}>.dev</span>
+                carlos<span className={styles.accent}>cle.dev</span>
               </span>
             </div>
             <p className={styles.tagline}>
-              Construyendo sistemas backend robustos y escalables. Especializado
-              en Laravel, Node.js, NestJS, Python y arquitecturas limpias.
+              Desarrollador Full-Stack con más de 6 años de experiencia.
+              Especializado en Laravel, Node.js, Python, React y Remix.
             </p>
             <div className={styles.socials}>
               {socials.map((s) => (
@@ -76,7 +76,7 @@ export default function Footer() {
           <div className={styles.stack}>
             <h4 className={styles.linksTitle}>Stack Principal</h4>
             <div className={styles.stackTags}>
-              {["Laravel", "Node.js", "NestJS", "Python", "React.js", "PostgreSQL", "Docker", "DDD"].map((t) => (
+              {["Laravel", "Node.js", "PHP", "Python", "React", "MySQL", "PostgreSQL", "Docker"].map((t) => (
                 <span key={t} className={styles.stackTag}>{t}</span>
               ))}
             </div>

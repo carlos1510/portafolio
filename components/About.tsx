@@ -5,10 +5,10 @@ import { Code2, Server, Globe, Briefcase } from "lucide-react";
 import styles from "./About.module.css";
 
 const stats = [
-  { value: "3+", label: "Años de experiencia", icon: <Briefcase size={18} /> },
-  { value: "20+", label: "Proyectos completados", icon: <Globe size={18} /> },
-  { value: "10+", label: "Tecnologías dominadas", icon: <Code2 size={18} /> },
-  { value: "5+", label: "Arquitecturas aplicadas", icon: <Server size={18} /> },
+  { value: "6+", label: "Años de experiencia", icon: <Briefcase size={18} /> },
+  { value: "30+", label: "Proyectos completados", icon: <Globe size={18} /> },
+  { value: "15+", label: "Tecnologías dominadas", icon: <Code2 size={18} /> },
+  { value: "5+", label: "Sectores impactados", icon: <Server size={18} /> },
 ];
 
 const fadeUp = {
@@ -35,7 +35,7 @@ export default function About() {
           >
             <div className={styles.imageFrame}>
               <div className={styles.avatar}>
-                <span className={styles.avatarInitials}>CD</span>
+                <span className={styles.avatarInitials}>CC</span>
               </div>
               <div className={styles.imageGlow} />
             </div>
@@ -77,18 +77,39 @@ export default function About() {
                 <span className="gradient-text">sistemas robustos</span>
               </h2>
               <p className={styles.bio}>
-                Soy un desarrollador Full Stack con fuerte especialización en
-                backend. Me enfoco en crear APIs RESTful escalables, sistemas
-                distribuidos y arquitecturas limpias que sean mantenibles a
-                largo plazo.
+                Soy Bachiller en Ingeniería en Informática y Sistemas, con una
+                trayectoria de más de 6 años desarrollando soluciones
+                tecnológicas, especialmente en el sector salud. Mi enfoque se
+                centra en PHP, Python, React y Node, con una fuerte pasión por el
+                aprendizaje continuo y la enseñanza.
               </p>
               <p className={styles.bio}>
-                Trabajo con Laravel, Node.js, NestJS y Python para el backend,
-                aplicando patrones como DDD, arquitectura hexagonal y Clean
-                Architecture. En el frontend uso React.js cuando el proyecto
-                lo requiere. Tengo experiencia con PostgreSQL, MySQL, Docker y
-                distintas estrategias de despliegue.
+                Me especializo en crear sistemas integrales, desde el diseño de
+                bases de datos relacionales como PostgreSQL y MySQL, hasta el
+                desarrollo de backends robustos con Laravel, Express y FastAPI.
+                Busco siempre implementar soluciones que impacten positivamente
+                en la vida de las personas.
               </p>
+
+              <div className={styles.education}>
+                <h3 className={styles.educationTitle}>Educación</h3>
+                <div className={styles.eduItem}>
+                  <div className={styles.eduDot} />
+                  <div className={styles.eduContent}>
+                    <p className={styles.eduYear}>2010 - 2017</p>
+                    <p className={styles.eduDegree}>Ingeniería en Informática y Sistemas (Bachiller)</p>
+                    <p className={styles.eduSchool}>Universidad Nacional Agraria de la Selva</p>
+                  </div>
+                </div>
+                <div className={styles.eduItem}>
+                  <div className={styles.eduDot} />
+                  <div className={styles.eduContent}>
+                    <p className={styles.eduYear}>2023 - 2024</p>
+                    <p className={styles.eduDegree}>Full-stack Web Development (Intensivo)</p>
+                    <p className={styles.eduSchool}>Codeable</p>
+                  </div>
+                </div>
+              </div>
             </motion.div>
 
             {/* Stats */}

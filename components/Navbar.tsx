@@ -61,7 +61,7 @@ export default function Navbar() {
         >
           <Terminal size={20} strokeWidth={2} />
           <span>
-            carlos<span className={styles.accent}>.dev</span>
+            carlos<span className={styles.accent}>cle.dev</span>
           </span>
         </a>
 

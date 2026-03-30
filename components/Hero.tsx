@@ -6,22 +6,22 @@ import { ArrowDown, Github, Linkedin, ChevronRight } from "lucide-react";
 import styles from "./Hero.module.css";
 
 const roles = [
-  "Backend Developer",
-  "API Architect",
-  "System Designer",
-  "DevOps Enthusiast",
+  "Full-Stack Web Developer",
+  "PHP / Laravel Expert",
+  "Node.js & Python Developer",
+  "Software Engineer",
 ];
 
 const terminalLines = [
   { delay: 0.5, text: "$ whoami", type: "cmd" },
-  { delay: 1.0, text: "→ Carlos — Backend Developer", type: "out" },
-  { delay: 1.6, text: "$ tech --list", type: "cmd" },
-  { delay: 2.1, text: "→ Laravel · Node.js · NestJS · Python", type: "out" },
-  { delay: 2.7, text: "→ PostgreSQL · MySQL · Redis · Docker", type: "out" },
-  { delay: 3.3, text: "$ arch --patterns", type: "cmd" },
-  { delay: 3.8, text: "→ DDD · Hexagonal · Clean · MVC", type: "out" },
+  { delay: 1.0, text: "→ Carlos Clemente — Full-Stack Developer", type: "out" },
+  { delay: 1.6, text: "$ tech --stack", type: "cmd" },
+  { delay: 2.1, text: "→ PHP · Node · Python · React", type: "out" },
+  { delay: 2.7, text: "→ MySQL · Postgres · Redis · Docker", type: "out" },
+  { delay: 3.3, text: "$ exp --total", type: "cmd" },
+  { delay: 3.8, text: "→ 6+ years in Tech/Health sectors", type: "out" },
   { delay: 4.4, text: "$ status", type: "cmd" },
-  { delay: 4.9, text: "→ Available for hire ✓", type: "success" },
+  { delay: 4.9, text: "→ Ready to build solutions ✓", type: "success" },
 ];
 
 export default function Hero() {
@@ -99,8 +99,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className={styles.name}
           >
-            Hola, soy{" "}
-            <span className="gradient-text">Carlos</span>
+            Hola, soy <span className="gradient-text">Carlos Vásquez</span>
           </motion.h1>
 
           <motion.div
@@ -119,9 +118,9 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.35 }}
             className={styles.desc}
           >
-            Construyo APIs robustas, sistemas escalables y arquitecturas limpias
-            con Laravel, Node.js, NestJS y Python. Apasionado por el código que
-            realmente importa.
+            Desarrollador Full-Stack con más de 6 años de experiencia creando
+            soluciones robustas en PHP, Node.js y Python. Especializado en
+            el sector salud y apasionado por la escalabilidad.
           </motion.p>
 
           <motion.div
@@ -151,7 +150,7 @@ export default function Hero() {
             className={styles.socials}
           >
             <a
-              href="https://github.com/carlos-dev"
+              href="https://github.com/carloscle1510"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
@@ -160,7 +159,7 @@ export default function Hero() {
               <Github size={20} />
             </a>
             <a
-              href="https://linkedin.com/in/carlos-dev"
+              href="https://linkedin.com/in/carloscle1510"
               target="_blank"
               rel="noopener noreferrer"
               className={styles.socialLink}
@@ -192,13 +191,12 @@ export default function Hero() {
                   initial={{ opacity: 0, x: -10 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ duration: 0.3 }}
-                  className={`${styles.terminalLine} ${
-                    line.type === "cmd"
+                  className={`${styles.terminalLine} ${line.type === "cmd"
                       ? styles.termCmd
                       : line.type === "success"
-                      ? styles.termSuccess
-                      : styles.termOut
-                  }`}
+                        ? styles.termSuccess
+                        : styles.termOut
+                    }`}
                 >
                   {line.text}
                 </motion.div>

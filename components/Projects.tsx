@@ -17,66 +17,53 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "API REST – E-commerce",
+    title: "FansFutboll",
     description:
-      "Backend completo para plataforma de comercio electrónico con autenticación JWT, manejo de inventario, pagos y notificaciones.",
-    tags: ["Laravel", "PostgreSQL"],
-    stack: ["Laravel", "PostgreSQL", "Redis", "Docker"],
-    github: "#",
-    demo: "#",
+      "Aplicativo web para streaming de fútbol en vivo, consumiendo APIs externas de eventos deportivos y canales disponibles en tiempo real.",
+    tags: ["Next.js", "Tailwind"],
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "API Streaming"],
+    github: "https://github.com/carloscle1510",
+    color: "#ef4444",
+  },
+  {
+    title: "Aplicación Web Chat",
+    description:
+      "Sistema de chat grupal en tiempo real con registro de usuarios, avatares y autenticación JWT. Comunicación bidireccional eficiente.",
+    tags: ["Node.js", "Angular 16"],
+    stack: ["Node.js", "Express", "Socket.io", "MySQL", "Angular 16", "TypeScript"],
+    github: "https://github.com/carloscle1510",
     color: "#10b981",
   },
   {
-    title: "Microservicio de Pagos",
+    title: "Sistema de Créditos Prendarios",
     description:
-      "Servicio de procesamiento de pagos con NestJS, integración con Stripe/PayPal y arquitectura hexagonal.",
-    tags: ["NestJS", "Node.js"],
-    stack: ["NestJS", "TypeScript", "PostgreSQL", "RabbitMQ"],
-    github: "#",
+      "Plataforma para gestión de préstamos prendarios, apertura de caja, contratos en PDF y control de pagos.",
+    tags: ["Laravel", "React"],
+    stack: ["Laravel 8", "React", "JavaScript", "Tailwind CSS", "MySQL"],
+    github: "https://github.com/carloscle1510",
     color: "#8b5cf6",
   },
   {
-    title: "Sistema de Gestión DDD",
+    title: "Boardable",
     description:
-      "Aplicación empresarial con Domain Driven Design, CQRS y Event Sourcing para gestión de recursos humanos.",
-    tags: ["Python", "DDD"],
-    stack: ["Python", "FastAPI", "PostgreSQL", "DDD", "CQRS"],
-    github: "#",
-    demo: "#",
+      "Aplicación de gestión de tareas con perfiles de usuario, personalización por colores y persistencia en Postgresql.",
+    tags: ["Node.js", "React"],
+    stack: ["Node.js", "TypeScript", "React", "JavaScript", "PostgreSQL"],
+    github: "https://github.com/carloscle1510",
     color: "#06b6d4",
   },
   {
-    title: "Dashboard Analytics",
+    title: "SISME - Préstamos Diarios",
     description:
-      "Panel de control en tiempo real con WebSockets, visualización de métricas y generación de reportes.",
-    tags: ["Node.js", "React.js"],
-    stack: ["Node.js", "React.js", "MySQL", "Socket.io"],
-    github: "#",
-    demo: "#",
+      "Sistema de préstamos para cobros diarios/semanales con gestión completa de clientes y estados financieros.",
+    tags: ["Laravel", "AngularJS"],
+    stack: ["Laravel", "AngularJS", "Bootstrap", "JavaScript", "MySQL"],
+    github: "https://github.com/carloscle1510",
     color: "#f59e0b",
-  },
-  {
-    title: "CLI DevOps Tool",
-    description:
-      "Herramienta de línea de comandos en Python para automatizar despliegues, backups y monitoreo de servidores.",
-    tags: ["Python", "Docker"],
-    stack: ["Python", "Docker", "Bash", "Linux"],
-    github: "#",
-    color: "#ec4899",
-  },
-  {
-    title: "Auth Service – OAuth2",
-    description:
-      "Servicio de autenticación con OAuth2, soporte multi-tenant, refresh tokens y control de sesiones.",
-    tags: ["NestJS", "PostgreSQL"],
-    stack: ["NestJS", "PostgreSQL", "JWT", "Redis"],
-    github: "#",
-    demo: "#",
-    color: "#10b981",
   },
 ];
 
-const allTags = ["Todos", "Laravel", "Node.js", "NestJS", "Python", "React.js", "DDD", "Docker", "PostgreSQL"];
+const allTags = ["Todos", "Laravel", "Node.js", "Next.js", "React", "AngularJS", "Socket.io", "PostgreSQL", "MySQL"];
 
 export default function Projects() {
   const [filter, setFilter] = useState("Todos");
